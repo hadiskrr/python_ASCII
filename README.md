@@ -11,15 +11,11 @@ Aperçu :
 ## Lancer
 
 ```
-python mains_ASCI.py
+python python_ASCI.py
 ```
 
 Python 3 suffit, rien à installer. Échap pour quitter.
 
 ## Fichier
 
-- `mains_ASCI.py` : tout le code
-
-## Inspiration
-
-Une vidéo TikTok de @oaoaexhades.
+- `python_ASCI.py` : tout le code
