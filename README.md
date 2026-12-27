@@ -5,7 +5,8 @@ Tout est dessiné avec des caractères ASCII. Les mains sont celles de *La Créa
 
 Aperçu :
 
-<img width="717" height="459" alt="Python_ASCII" src="Python_ASCII.png" />
+<img width="717,4" height="459" alt="Python_ASCII-Photoroom" src="https://github.com/user-attachments/assets/90bc8c1f-2698-4128-9080-1d1f68f555fc" />
+
 
 ## Lancer
 
