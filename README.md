@@ -11,11 +11,11 @@ Aperçu :
 ## Lancer
 
 ```
-python python_ASCI.py
+python python_ASCII.py
 ```
 
 Python 3 suffit, rien à installer. Échap pour quitter.
 
 ## Fichier
 
-- `python_ASCI.py` : tout le code
+- `python_ASCII.py` : tout le code
